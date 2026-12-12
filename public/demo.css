@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 19px;
+    color: black;
+    background-color: #eef1f7;
+    background-image: url("download.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px 30px;
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: rgb(48, 0, 190);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    margin: 0 4px;
+    border-radius: 5px;
+    border: 1px solid rgb(48, 0, 190);
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgb(48, 0, 190);
+    color: white;
+}
+
+h2 {
+    border-bottom: 2px solid rgb(48, 0, 190);
+    padding-bottom: 6px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid rgb(48, 0, 190);
+    display: block;
+    margin: 15px auto;
+}
+
+.hero-banner {
+    text-align: center;
+    padding: 10px;
+}
+
+.hobi-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.hobi-teks {
+    flex: 1 1 280px;
+}
+
+.hobi-fotos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hobi-foto {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid rgb(48, 0, 190);
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+}
